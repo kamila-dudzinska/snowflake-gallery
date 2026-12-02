@@ -1,0 +1,16 @@
+{
+  "format": "kod-sniegu-flake",
+  "version": 1,
+  "year": 2026,
+  "seed": 431035279,
+  "sql": "WITH polaczone AS (\n    SELECT\n        b.position,\n        b.length * 1.25 AS length,\n        b.angle,\n        c.thickness,\n        c.size\n    FROM branches b\n    JOIN crystals c\n      ON b.branch_id = c.branch_id\n\n    UNION ALL\n\n    SELECT\n        c.position,\n        c.length,\n        c.angle,\n        c.thickness,\n        c.size\n    FROM crystal c\n    WHERE c.position > 20\n      AND NOT (c.position BETWEEN 50 AND 80 AND c.length < 25)\n)\nSELECT\n    position,\n    length,\n    angle,\n    CASE\n        WHEN length > 40 THEN thickness * 1.3\n        ELSE thickness * 0.85\n    END AS thickness,\n    CASE\n        WHEN position > 80 THEN size * 1.5\n        ELSE size\n    END AS size\nFROM polaczone;",
+  "title": "Wyważony Szron",
+  "question": "Zrobić gęsty, ale nie przytłaczający płatek z wyraźną koroną kryształków na końcach i czystszym środkiem.",
+  "insight": "Połączyłem branches i crystals przez JOIN (length * 1.25) i dokleiłem UNION ALL z crystal po odfiltrowaniu tłoku w okolicach 50–80, a na koniec CASE WHEN podbiło kryształki na końcach i zróżnicowało grubość linii.",
+  "key_techniques": "CTE, JOIN, CASE",
+  "verification": "Zapytanie zwróciło 14 wierszy, każdy z kompletem pięciu kolumn liczbowych, bez NULL. position: od 14 do 92, length: od 6 do 52.5, angle: od 34° do 61°. Kryształki na końcach gałązek: 11.",
+  "question_en": "",
+  "insight_en": "",
+  "key_techniques_en": "CTE, JOIN, CASE",
+  "verification_en": "The query returned 14 rows, each with all five numeric columns and no NULLs. position: 14 to 92, length: 6 to 52.5, angle: 34° to 61°. Crystals at branch tips: 11."
+}
