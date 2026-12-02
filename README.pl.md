@@ -13,12 +13,12 @@ Bez rysowania, tylko SQL.
 <!-- gallery:start -->
 ### Najnowszy płatek
 
-<a href="flakes/dawidrcj/lodowa-siec/README.pl.md"><img src="flakes/dawidrcj/lodowa-siec/hero.svg" width="760" alt="Lodowa sieć"></a>
+<a href="flakes/KamilDataAnalyst/wywazony-szron/README.pl.md"><img src="flakes/KamilDataAnalyst/wywazony-szron/hero.svg" width="760" alt="Wyważony Szron"></a>
 
-### Wszystkie płatki (3)
+### Wszystkie płatki (4)
 
 <table>
-<tr><td align="center" valign="top" width="25%"><a href="flakes/dawidrcj/lodowa-siec/README.pl.md"><img src="flakes/dawidrcj/lodowa-siec/flake.svg" width="160" alt="Lodowa sieć"></a><br><b>Lodowa sieć</b><br><a href="https://github.com/dawidrcj">@dawidrcj</a></td><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/nested-stars/README.pl.md"><img src="flakes/Waderlla/nested-stars/flake.svg" width="160" alt="Nested stars"></a><br><b>Nested stars</b><br><sub>Gwiazdy w gwieździe</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/starry-dendrite/README.pl.md"><img src="flakes/Waderlla/starry-dendrite/flake.svg" width="160" alt="Starry dendrite"></a><br><b>Starry dendrite</b><br><sub>Gwiaździsty dendryt</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="flakes/KamilDataAnalyst/wywazony-szron/README.pl.md"><img src="flakes/KamilDataAnalyst/wywazony-szron/flake.svg" width="160" alt="Wyważony Szron"></a><br><b>Wyważony Szron</b><br><a href="https://github.com/KamilDataAnalyst">@KamilDataAnalyst</a></td><td align="center" valign="top" width="25%"><a href="flakes/dawidrcj/lodowa-siec/README.pl.md"><img src="flakes/dawidrcj/lodowa-siec/flake.svg" width="160" alt="Lodowa sieć"></a><br><b>Lodowa sieć</b><br><a href="https://github.com/dawidrcj">@dawidrcj</a></td><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/nested-stars/README.pl.md"><img src="flakes/Waderlla/nested-stars/flake.svg" width="160" alt="Nested stars"></a><br><b>Nested stars</b><br><sub>Gwiazdy w gwieździe</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/starry-dendrite/README.pl.md"><img src="flakes/Waderlla/starry-dendrite/flake.svg" width="160" alt="Starry dendrite"></a><br><b>Starry dendrite</b><br><sub>Gwiaździsty dendryt</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
 </table>
 <!-- gallery:end -->
 
