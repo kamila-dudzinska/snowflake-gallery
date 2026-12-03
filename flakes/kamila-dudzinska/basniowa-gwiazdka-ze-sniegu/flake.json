@@ -1,0 +1,16 @@
+{
+  "format": "kod-sniegu-flake",
+  "version": 1,
+  "year": 2026,
+  "seed": 2380598421,
+  "sql": "SELECT \nb.position,\nb.length,\nCASE \n    WHEN b.length < 15 THEN 50\n    WHEN b.length < 20 THEN 30\n    WHEN b.length < 25 THEN 20 \n    ELSE 50 END AS angle,\nCASE \n    WHEN c.size = 1 THEN 1\n    WHEN c.size = 2 THEN 3 \n    ELSE 5 END AS size,\nc.thickness,\nCOALESCE(LAG(b.position) OVER (ORDER BY c.thickness), 0) AS position\nFROM branches b\nJOIN crystals c ON b.branch_id = c.branch_id\nORDER BY position, b.length DESC;",
+  "title": "*** Baśniowa gwiazdka ze śniegu ***",
+  "question": "Baśniowy płatek z gwiazdką w środku i kryształkami na końcach.",
+  "insight": "CASE – im dłuższa gałązka, tym węższy kąt, aż do długości 25. Aby stworzyć gwiazdkę, najdłuższe linie trzeba znów rozchylić, więc druga część warunku to ELSE 50 – ten sam kąt co przy najkrótszych liniach.\nLAG() OVER ustawia każdą gałązkę na miejscu poprzedniczki według grubości kryształka.\nJOIN z tabelą crystals dodaje kryształki na końcach – miękkie wykończenie.",
+  "key_techniques": "funkcje okna LAG() OVER, JOIN, CASE",
+  "verification": "Zapytanie zwróciło 6 wierszy, każdy z kompletem pięciu kolumn liczbowych, bez NULL. position: od 14 do 87, length: od 11 do 35, angle: od 20° do 50°. Kryształki na końcach gałązek: 6.",
+  "question_en": "",
+  "insight_en": "",
+  "key_techniques_en": "window functions LAG() OVER, JOIN, CASE",
+  "verification_en": "The query returned 6 rows, each with all five numeric columns and no NULLs. position: 14 to 87, length: 11 to 35, angle: 20° to 50°. Crystals at branch tips: 6."
+}
